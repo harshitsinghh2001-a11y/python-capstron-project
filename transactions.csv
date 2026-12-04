@@ -1,0 +1,3 @@
+Date,Account,Type,Amount,Balance
+2026-12-05 00:09:32,SavingsAccount,Deposit,2000.0,7000.0
+2026-12-05 00:09:45,SavingsAccount,Interest,280.0,7280.0
