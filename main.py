@@ -53,12 +53,8 @@ def read_transactions():
         print("No transaction history found.")
 
     return records
-
-
-# =====================================
+    
 # BASE ACCOUNT CLASS
-# =====================================
-
 class Account:
 
     def __init__(self, holder, balance=0):
